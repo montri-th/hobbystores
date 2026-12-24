@@ -1,0 +1,145 @@
+{
+ "registryId": "research.TH.hobby",
+ "datasetKey": "hobbyStores",
+ "datasetName": "CityMETER Hobby Stores Thailand",
+ "nameTh": "ร้านงานอดิเรก",
+ "masterTitle": "CityMETER Hobby Stores Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_HOST_VENUES"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "listed": [
+  {
+   "count_role": [
+    "source_pos_candidate"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "count_role"
+ ],
+ "segments": [
+  {
+   "key": "gift",
+   "th": "ของขวัญ ไลฟ์สไตล์ และร้านวาไรตี้",
+   "short": "ของขวัญ วาไรตี้",
+   "en": "Gifts, lifestyle and variety stores",
+   "shortEn": "Gifts",
+   "when": [
+    {
+     "segment": [
+      "Lifestyle / gifts / design household",
+      "gifts_souvenirs_keepsakes",
+      "ของขวัญ / ไลฟ์สไตล์ / ร้านวาไรตี้"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "books",
+   "th": "หนังสือและมังงะ",
+   "short": "หนังสือ",
+   "en": "Books and manga",
+   "shortEn": "Books",
+   "when": [
+    {
+     "segment": [
+      "หนังสือ / มังงะ",
+      "หนังสือ / เครื่องเขียน"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "stationery",
+   "th": "เครื่องเขียน ศิลปะ และงานฝีมือ",
+   "short": "เครื่องเขียน",
+   "en": "Stationery, art and crafts",
+   "shortEn": "Stationery",
+   "when": [
+    {
+     "segment": [
+      "art_crafts_gifts_collectibles",
+      "งานเย็บ / งานฝีมือ",
+      "เครื่องเขียน / ศิลปะ / งานฝีมือ"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "toys",
+   "th": "ของเล่น อาร์ตทอย การ์ดและเกม",
+   "short": "ของเล่น",
+   "en": "Toys, art toys, cards and games",
+   "shortEn": "Toys",
+   "when": [
+    {
+     "segment": [
+      "Collectible figures and anime retail",
+      "Designer/art toy dedicated concept store",
+      "การ์ด / เกม / ของสะสม",
+      "ของเล่น / ตัวต่อ / ตุ๊กตา",
+      "บอร์ดเกม / การ์ด / มินิเอเจอร์",
+      "อาร์ตทอย / โมเดล / ของสะสม",
+      "เกม / ขอบเขตข้างเคียง"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "ร้านอื่นในทะเบียน",
+   "short": "อื่น ๆ",
+   "en": "Other stores",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "source_coordinate_not_field_verified",
+   "source_point_selected"
+  ],
+  "host": [
+   "host_reference"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "source_qualified_named_host_identity",
+    "accepted_identity_and_located_in",
+    "source_qualified_exact_named_hotel_retail_component"
+   ]
+  },
+  {
+   "id": "citymeter_shopping_center_id",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "source_qualified_named_host_identity",
+    "accepted_identity_and_located_in",
+    "source_qualified_exact_named_hotel_retail_component"
+   ]
+  }
+ ],
+ "personLabel": "ร้านงานอดิเรก (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a store a brand's own source lists — books, stationery, toys, collectibles, gifts and variety stores — not a field-verified shopfront",
+ "countRuleTh": "นับหนึ่งรายการต่อร้านงานอดิเรกที่แหล่งของแบรนด์ยังระบุ ทั้งร้านหนังสือ เครื่องเขียน ของเล่น ของสะสม ของขวัญ และร้านวาไรตี้ ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว",
+ "countRuleEn": "One count per hobby store a brand's own source still lists — books, stationery, toys, collectibles, gifts and variety stores — with a province; a store under several brands is counted once.",
+ "limitations": [
+  "Listings are source observations (brands' and retailers' own store locators), not field-verified operating hobby stores.",
+  "Coverage is what the research collected, not a census of every one of the hobby stores in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}
