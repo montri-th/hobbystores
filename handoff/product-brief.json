@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-hobby-stores",
-  "productVersion": "0.1.0",
-  "updatedOn": "2026-12-24",
+  "productVersion": "0.2.0",
+  "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/hobbystores",
   "liveUrl": "https://montri-th.github.io/hobbystores/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/hobbystores/",
-  "releaseTag": "20261224-r1",
+  "releaseTag": "20261225-r1",
   "delivery": {
-    "cacheTag": "?v=20261224-r1"
+    "cacheTag": "?v=20261225-r1"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.7.7"
+    "version": "0.7.8"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -40,11 +40,22 @@
     "rows": "the focused selection: pins, counters, table",
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
+      "all": 3329,
       "listed": 2841,
       "review": 488,
-      "default": "listed"
-    }
+      "default": "all"
+    },
+    "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
   },
+  "everyListing": {
+    "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
+    "records": 3329,
+    "passTheCountRule": 2841,
+    "withoutAProvince": 16,
+    "outOfTotals": 27,
+    "positionNotVerified": 11
+  },
+  "areaMeasure": "brands; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "firstAha": {
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
@@ -59,18 +70,36 @@
         "วงแหวนรามอินทรา"
       ],
       "brands": 46,
-      "totalBrands": 221,
-      "outlets": 88,
-      "totalOutlets": 2841
+      "totalBrands": 225,
+      "listings": 90,
+      "totalListings": 3302
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "venueCampus": {
+    "rule": "a listing in a mall shows every building of the mall's checked site (at the owner's request, release 0.2.0)",
+    "module": "js/shell/venue-campus.js",
+    "ownedBy": "the shared shell (citymeter-shell 0.7.8): never edited in one repository",
+    "sites": {
+      "path": "../shoppingcenter/data/venue-sites.json",
+      "from": "CityMETER · Shopping Center",
+      "count": 394,
+      "checked": [
+        "2026-11-06",
+        "2026-12-16"
+      ]
+    },
+    "buildings": "the basemap's OpenStreetMap buildings; CityMETER's own only where OpenStreetMap has none",
+    "heights": "basemap or modelled heights, for the picture: not a measurement",
+    "notDrawn": "a shop's unit inside the mall",
+    "withoutASite": "the building the mall's own point stands in"
   },
   "data": {
     "master": {
       "title": "CityMETER Hobby Stores Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "dc338d4b2058b50c042d752f582e2b68c9b83630ecb8b082314d9de37a46b566",
-      "exportedOn": "2026-12-24",
+      "exportSha256": "f4ec1b9f4a649839d81ade95d6883322cfcccdc15d91dcba09244e14a494e6fd",
+      "exportedOn": "2026-12-25",
       "rows": 3329
     },
     "countRule": {
@@ -78,44 +107,57 @@
       "en": "One count per hobby store a brand's own source still lists — books, stationery, toys, collectibles, gifts and variety stores — with a province; a store under several brands is counted once."
     },
     "files": {
-      "data/shops.json": "392f7a3f0297f3896c3114ab00ae8f3d7925ebfc3976f51288fd9f021b5e85f8",
-      "data/neighborhoods.geojson": "b0fd2401008178a9d476da30907d1fea2362062116d42f2db006816ca89b7004",
-      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
-      "data/venue-buildings.geojson": "96fa894a8fb700d66dbc1dea0d3eff5ec6c201b5d1a9c891fca4607e1e10bc5d",
-      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
-      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+      "data/shops.json": "8ff4c88c714785b94236eb87975c820777a6a719d0e7378904ebc3ff2a1337e2",
+      "data/neighborhoods.geojson": "3b0ef34b8fd437722196e481553e90f792c2803b19740f55e78d6ba319309632",
+      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
+      "data/venue-buildings.geojson": "d7ddd343efe04a804707e3fd3e3ce01f013e728817b30e87689d3c067ed954c7",
+      "data/brand-logos.json": "94f68a378dfd177f2a481fafadf774c05ac07dfe4b3b22aab3f4b2d9b1a65737",
+      "data/venue-logos.json": "60456f880b8440680cb048385c58e3b30a91f33182e41eb58df5f49c61216fbd",
+      "assets/brand-logos.svg": "eaa0c38a410f9529fb955e50bb45f725409a67b5578b3bd1a43dc4fdb6b316c8",
+      "assets/venue-logos.svg": "766bc8beb310e81f35af7f5351d84e89fac3e6bccbf5021ad23947f8828065c4",
+      "assets/brand-logos-manifest.json": "49af5b3d98be74a1d1acea7ed1e665481ca6b24bb530822925318d4bd620afa4"
     },
     "counts": {
       "records": 3329,
       "listed": 2841,
+      "waiting": 488,
+      "withProvince": 3313,
+      "outOfTotals": 27,
+      "placed": 2521,
+      "placedBy": {
+        "host": 336,
+        "unverified": 11,
+        "own": 2174
+      },
+      "brands": 225,
+      "listedBrands": 221,
+      "provinces": 77,
+      "venues": 264,
+      "neighbourhoods": 214,
+      "inNeighbourhoods": 701,
+      "segments": {
+        "stationery": 353,
+        "gift": 1934,
+        "books": 825,
+        "toys": 190
+      },
       "review": {
         "planned": 1,
         "held": 459,
         "not_counted": 1,
         "duplicate": 27
-      },
-      "listedPlaced": 2490,
-      "placedBy": {
-        "host": 334,
-        "own": 2156
-      },
-      "brands": 221,
-      "provinces": 77,
-      "venues": 264,
-      "neighbourhoods": 213,
-      "listedInNeighbourhoods": 696,
-      "segments": {
-        "stationery": 256,
-        "gift": 1881,
-        "books": 551,
-        "toys": 153
       }
+    },
+    "sourceLinksWithheld": {
+      "telephone": 1,
+      "line_id": 1,
+      "account_handle": 4
     },
     "checkedRange": [
       "2026-11-03",
       "2026-12-20"
     ],
-    "exportedOn": "2026-12-24"
+    "exportedOn": "2026-12-25"
   },
   "areaContext": {
     "measure": "population",
@@ -125,18 +167,36 @@
     "en": "Registered population",
     "rule": "context for the area, never a number of customers; no forecast; one definition per line"
   },
+  "logos": {
+    "brands": {
+      "onPage": 225,
+      "withMark": 88,
+      "ownMark": 81,
+      "markOfAnotherParty": 7,
+      "notShown": {
+        "no_file_in_register": 137
+      },
+      "spriteBytes": 724120
+    },
+    "venues": {
+      "withMark": 79,
+      "of": 264
+    },
+    "rights": "marks belong to their owners; collecting a file is not a trademark licence"
+  },
   "notPublished": [
     "telephone numbers",
     "street addresses",
+    "e-mail addresses",
+    "LINE accounts and personal accounts, also inside a source link (the site is named instead)",
     "personal names",
     "researcher notes",
-    "links into the research workspace",
-    "brand and venue logos (this release)"
+    "links into the research workspace"
   ],
   "limitations": [
     "Listings are source observations (brands' and retailers' own store locators), not field-verified operating hobby stores.",
     "Coverage is what the research collected, not a census of every one of the hobby stores in Thailand.",
-    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
     "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
     "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
     "Do not infer sales, footfall, income or demand from presence."

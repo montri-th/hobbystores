@@ -101,13 +101,27 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "source_coordinate_not_field_verified",
    "source_point_selected"
   ],
   "host": [
    "host_reference"
+  ],
+  "unverifiedRole": [
+   "not_selected",
+   "no_selected_outlet_point_raw_source_unvalidated"
+  ],
+  "rejectedRole": [
+   "not_selected_conflicting_source_point"
+  ],
+  "rejectedAudit": [
+   "source_point_held_province_conflict",
+   "source_province_boundary_conflict_hold"
+  ],
+  "raw": [
+   "raw_source_latitude",
+   "raw_source_longitude"
   ]
  },
  "venueLinks": [
@@ -130,6 +144,20 @@
    ]
   }
  ],
+ "logos": {
+  "status": {
+   "collected": "own",
+   "not_collected": "none",
+   "not_found": "none"
+  },
+  "rolePattern": "^(brand_primary|shared_chain_banner) · ",
+  "roles": {
+   "brand_primary": "brand",
+   "shared_chain_banner": "shared_banner"
+  },
+  "darkPattern": "พื้น dark",
+  "ownerPattern": "^shared_chain_banner · .*?ใช้ตรา (.+?) สำหรับ"
+ },
  "personLabel": "ร้านงานอดิเรก (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a store a brand's own source lists — books, stationery, toys, collectibles, gifts and variety stores — not a field-verified shopfront",
  "countRuleTh": "นับหนึ่งรายการต่อร้านงานอดิเรกที่แหล่งของแบรนด์ยังระบุ ทั้งร้านหนังสือ เครื่องเขียน ของเล่น ของสะสม ของขวัญ และร้านวาไรตี้ ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว",
@@ -137,7 +165,7 @@
  "limitations": [
   "Listings are source observations (brands' and retailers' own store locators), not field-verified operating hobby stores.",
   "Coverage is what the research collected, not a census of every one of the hobby stores in Thailand.",
-  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."
