@@ -13,6 +13,7 @@
   "store": "outlet_id",
   "brand": "brand_id"
  },
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "count_role": [
@@ -131,7 +132,9 @@
    "ok": [
     "source_qualified_named_host_identity",
     "accepted_identity_and_located_in",
-    "source_qualified_exact_named_hotel_retail_component"
+    "source_qualified_exact_named_hotel_retail_component",
+    "dated_primary_named_host_identity_operation_held",
+    "candidate_confirmed_by_citymeter_review"
    ]
   },
   {

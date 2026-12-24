@@ -8,14 +8,14 @@
   "scope": "Identify brands on pins, lists and details of this demo.",
   "rightsStatement": "Brand marks remain the property of their owners. Collecting a file and showing it to identify a brand in this demo is not a trademark licence and implies no endorsement."
  },
- "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, cropped, recoloured or traced; WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 53 on LDS surface-soft stone #E5E9E6, 19 on white #FFFFFF, 16 on dark #182327.",
- "renditionRule": "r3-side160-svg30000-q90-ceil12000",
- "masterExportSha256": "f4ec1b9f4a649839d81ade95d6883322cfcccdc15d91dcba09244e14a494e6fd",
+ "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, recoloured or traced, and shown without the wide blank margin some files keep round a small mark (7 files; the box shown is in the manifest, no pixel of a mark is cut); WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 53 on LDS surface-soft stone #E5E9E6, 19 on white #FFFFFF, 16 on dark #182327.",
+ "renditionRule": "r5-side160-svg30000-q90-ceil12000",
+ "masterExportSha256": "0ab026f7263a9ecf78a3a5b1966982ae37a3281411c487a281076634c448dc97",
  "outputs": [
   {
    "path": "assets/brand-logos.svg",
-   "sha256": "eaa0c38a410f9529fb955e50bb45f725409a67b5578b3bd1a43dc4fdb6b316c8",
-   "bytes": 724120,
+   "sha256": "0eb5292a7d254abb13e61ed247ff839933a1c661caa558c9cc49674806a347b9",
+   "bytes": 727814,
    "symbols": 87
   }
  ],
@@ -45,13 +45,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "d3e50069713a81a6ad14ede93ca4870794a80b8d05a6d67fad2806565ec743c6",
-   "renditionBytes": 2550,
+   "renditionSHA256": "a7fc29bc5842cc501da090b29131676da33d2c8051f0350e5580a92ad9460e0a",
+   "renditionBytes": 3398,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 108,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    78,
+    169,
+    625,
+    537
+   ],
    "symbols": [
     {
      "id": "logo-00927384959c8da5-w",
@@ -633,13 +639,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 150,
    "originalHeight": 150,
-   "renditionSHA256": "90700e6bb0bc8dd9048f356b67b6a200bd51ecf2b3d8401b27b69d7947c6bae0",
-   "renditionBytes": 3418,
+   "renditionSHA256": "4b56ef2a8dcb49b7948302b0a2d074d60c9ed1be946db641f220b57ad82620bd",
+   "renditionBytes": 3608,
    "renditionMime": "image/webp",
-   "renditionWidth": 150,
-   "renditionHeight": 150,
+   "renditionWidth": 112,
+   "renditionHeight": 100,
    "rendition": "reencoded",
    "encoding": "lossy-q90",
+   "shownBox": [
+    19,
+    25,
+    131,
+    125
+   ],
    "symbols": [
     {
      "id": "logo-33e8fef0dd3b9fe5-w",
@@ -717,13 +729,19 @@
    "originalMime": "image/webp",
    "originalWidth": 368,
    "originalHeight": 368,
-   "renditionSHA256": "02724e40435cf897a819636e18779b58901b45f66ddaef8e512dc5d22b373190",
-   "renditionBytes": 2404,
+   "renditionSHA256": "db80ca6a66343030688c3ee08aaca6ca99233ac88e2f5f7e2310ed5b694ada6f",
+   "renditionBytes": 3576,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 111,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    53,
+    104,
+    316,
+    286
+   ],
    "symbols": [
     {
      "id": "logo-41047c94f3924fe8-w",
@@ -1333,13 +1351,19 @@
    "originalMime": "image/webp",
    "originalWidth": 336,
    "originalHeight": 336,
-   "renditionSHA256": "455694a858e5ed40b8ddcce73ca10f7b1fae04b0e4a03c68be4ad4efe0ab5915",
-   "renditionBytes": 1932,
+   "renditionSHA256": "e2750e8f90c9f1702d6072ae3b2bbd7f8bf17eaffa1da8e6724595e8784de39b",
+   "renditionBytes": 2048,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 50,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    15,
+    121,
+    321,
+    216
+   ],
    "symbols": [
     {
      "id": "logo-91b4187d00b3c2ce-w",
@@ -1501,13 +1525,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "7d1a2d695bc193bbd62ed92686858d7429f88525eae895a29538026a170457d2",
-   "renditionBytes": 2536,
+   "renditionSHA256": "3abe93fea14d407d1c8ef41881a0c9238e491ec859ca94ba4d1ca8ce4f5d857e",
+   "renditionBytes": 2556,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 63,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    0,
+    219,
+    720,
+    502
+   ],
    "symbols": [
     {
      "id": "logo-b28c4cafd5ab8ce9-w",
@@ -2117,13 +2147,19 @@
    "originalMime": "image/webp",
    "originalWidth": 336,
    "originalHeight": 336,
-   "renditionSHA256": "47bccff12f47991004b167a92cc40a4bd31f9ebb0fa5380a1d1abd3444341792",
-   "renditionBytes": 1796,
+   "renditionSHA256": "be1787db642b5d376ff0737bf750f04d536ff9d2aa9f16198036b4bf262e75f9",
+   "renditionBytes": 2012,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 73,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    19,
+    100,
+    317,
+    236
+   ],
    "symbols": [
     {
      "id": "logo-dd5f0bd6f2af20cb-w",
@@ -2145,13 +2181,19 @@
    "originalMime": "image/png",
    "originalWidth": 828,
    "originalHeight": 828,
-   "renditionSHA256": "33b79ba4d647c0ce06ea5254939b4c04efeadb4d79497d309567e1a81c9e174d",
-   "renditionBytes": 7408,
+   "renditionSHA256": "4004be9bf8c6ed3102a8033748701bf5bf7e4e5ab99d38c15edf0bcb6bf6dfd0",
+   "renditionBytes": 7624,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 101,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    0,
+    139,
+    828,
+    663
+   ],
    "symbols": [
     {
      "id": "logo-e2add5f72eb341c7-s",
