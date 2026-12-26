@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-hobby-stores",
-  "productVersion": "0.3.5",
-  "updatedOn": "2026-12-25",
+  "productVersion": "0.3.6",
+  "updatedOn": "2026-12-26",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/hobbystores",
   "liveUrl": "https://montri-th.github.io/hobbystores/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/hobbystores/",
-  "releaseTag": "20261225-r8",
+  "releaseTag": "20261225-r9",
   "delivery": {
-    "cacheTag": "?v=20261225-r8"
+    "cacheTag": "?v=20261225-r9"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -78,15 +78,15 @@
     "rule": "a listing outside every linked mall shows the building its own point stands in (3 m at a wall), else the nearest within 25 m, said as not confirmed (at the owner's request, release 0.3.0)",
     "module": "js/shell/venue-campus.js installPlaceBuildings",
     "measured": {
-      "on": "2026-12-25",
+      "on": "2026-12-26",
       "with": "CityMETER building footprints (V4); the page asks OpenStreetMap first, so a pin may read differently there",
-      "listingsOnTheirOwnPoint": 1525,
+      "listingsOnTheirOwnPoint": 1499,
       "noFootprintsThereToMeasure": 80,
-      "inside": 759,
+      "inside": 745,
       "nearestUpTo5m": 60,
-      "nearest5to10m": 166,
-      "nearest10to25m": 227,
-      "noneWithin25m": 233
+      "nearest5to10m": 164,
+      "nearest10to25m": 225,
+      "noneWithin25m": 225
     }
   },
   "firstAha": {
@@ -114,7 +114,7 @@
       ],
       "brands": 47,
       "totalBrands": 225,
-      "listings": 93,
+      "listings": 94,
       "totalListings": 3302
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -139,11 +139,11 @@
   },
   "venueLinks": {
     "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
-    "listings": 1007,
-    "passTheCountRule": 1005,
-    "confirmedByTheReviewOfPublicTenantRosters": 329,
-    "onTheVenuesReferencePoint": 10,
-    "venues": 377
+    "listings": 1033,
+    "passTheCountRule": 1030,
+    "confirmedByTheReviewOfPublicTenantRosters": 355,
+    "onTheVenuesReferencePoint": 19,
+    "venues": 385
   },
   "changes": {
     "from": "0.2.1",
@@ -162,8 +162,8 @@
     "master": {
       "title": "CityMETER Hobby Stores Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "0ab026f7263a9ecf78a3a5b1966982ae37a3281411c487a281076634c448dc97",
-      "exportedOn": "2026-12-25",
+      "exportSha256": "fa77919fb78a2e1d0fa87d59edac3646743e3499584d8eb5c389e4f3984ddd67",
+      "exportedOn": "2026-12-26",
       "rows": 3329
     },
     "countRule": {
@@ -171,15 +171,15 @@
       "en": "One count per hobby store a brand's own source still lists — books, stationery, toys, collectibles, gifts and variety stores — with a province; a store under several brands is counted once."
     },
     "files": {
-      "data/shops.json": "c7558538207428c273eb7d47db200e329f539ec3c7c9d03f9e1eaa37650c1709",
-      "data/neighborhoods.geojson": "61b6659df28c1670f0f267628d510da681f080a2cbff2ee8a8c90e6a7c5107d4",
-      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
-      "data/venue-buildings.geojson": "95b30afd82a84a90aadb697d3911453e7cca342950fe5792118b1d703d96adb9",
-      "data/brand-logos.json": "d30c5636a05e1196c6e05a8ed732373ea1d57971cb1ef8348b3c8a5c225032ef",
-      "data/venue-logos.json": "28870bec732bc6be6605b1e585fb297b247be8c4c8c640fe9c6b8f3c2da891cb",
+      "data/shops.json": "1790d4e9bc32d140ea633254f1c70e7aeee330f73ec95fdcd7ca058f3fe2a2dc",
+      "data/neighborhoods.geojson": "9be7639745825253bfe5fe3645f012eaa87d02abe2f348455b2581e06d37ae80",
+      "data/provinces.geojson": "366d599b4b6233b787fcd19c6dbbfedeaec112da044eb88d85feba93cc4d1ceb",
+      "data/venue-buildings.geojson": "c8c1a165dac2b66fbb087252b9f7b15182cb5416903fc20ce3ba65e4c5a24ad7",
+      "data/brand-logos.json": "5e5dd26ea082b0764869c20415c29c8351e45cae35bd0369719d7e33977ed9dc",
+      "data/venue-logos.json": "90a25548178632e0cfac0776df9a603cdd48b69e21cc5b278cd9a79802647e2a",
       "assets/brand-logos.svg": "0eb5292a7d254abb13e61ed247ff839933a1c661caa558c9cc49674806a347b9",
       "assets/venue-logos.svg": "ae1f3b1d7e466ee9ebd401cb8510f4f803232cda7ff1b5ebb2a2093bc598f571",
-      "assets/brand-logos-manifest.json": "17933c27e47874e6d78d31861a4b010aafffe7a5d641f794d13e1ce11344bc0f"
+      "assets/brand-logos-manifest.json": "a5b228ea1db6346c7df309142284ac6d56de958135bf268ce576d02b9fc1722a"
     },
     "counts": {
       "records": 3329,
@@ -191,15 +191,15 @@
       "placedBy": {
         "host": 336,
         "unverified": 11,
-        "own": 2174,
-        "venue": 10
+        "own": 2165,
+        "venue": 19
       },
       "brands": 225,
       "listedBrands": 221,
       "provinces": 77,
-      "venues": 377,
+      "venues": 385,
       "neighbourhoods": 214,
-      "inNeighbourhoods": 705,
+      "inNeighbourhoods": 707,
       "segments": {
         "stationery": 353,
         "gift": 1934,
@@ -222,7 +222,7 @@
       "2026-11-03",
       "2026-12-20"
     ],
-    "exportedOn": "2026-12-25"
+    "exportedOn": "2026-12-26"
   },
   "areaContext": {
     "measure": "population",
@@ -246,7 +246,7 @@
     },
     "venues": {
       "withMark": 82,
-      "of": 377
+      "of": 385
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },
