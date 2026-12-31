@@ -1,0 +1,137 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 18,
+ "groups": {
+  "HOB-BR-0002": {
+   "group": "TCC Group",
+   "th": "ทีซีซี กรุ๊ป",
+   "basis": "other page",
+   "source": "asiabooks.lnwshop.com",
+   "url": "https://asiabooks.lnwshop.com/aboutus"
+  },
+  "HOB-BR-0006": {
+   "group": "Amarin Group",
+   "th": "กลุ่มอมรินทร์",
+   "basis": "official page",
+   "source": "Amarin Corporations",
+   "url": "https://amarin.co.th/en/onshop/naiin/"
+  },
+  "HOB-BR-0007": {
+   "group": "Jurangkool Group",
+   "th": "กลุ่มจุฬางกูร",
+   "basis": "other page",
+   "source": "image.makewebeasy.net",
+   "url": "https://image.makewebeasy.net/makeweb/0/9b62lAyz6/Document/One_Report_2025.pdf#page=42"
+  },
+  "HOB-BR-0008": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "annual report",
+   "source": "Central Retail – 56-1 One Report",
+   "url": "https://hub.optiwise.io/storage/13/annual-report/2025/crc-ar2025-en.pdf#page=72"
+  },
+  "HOB-BR-0010": {
+   "group": "Office of the Welfare Promotion Commission for Teachers and Educational Personnel",
+   "th": "สำนักงาน สกสค.",
+   "basis": "official page",
+   "source": "องค์การค้าของ สกสค.",
+   "url": "https://suksapan.or.th/about"
+  },
+  "HOB-BR-0024": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "annual report",
+   "source": "Central Retail – 56-1 One Report",
+   "url": "https://hub.optiwise.io/storage/13/annual-report/2025/crc-ar2025-en.pdf#page=72"
+  },
+  "HOB-BR-0025": {
+   "group": "The Mall Group",
+   "th": "เดอะมอลล์ กรุ๊ป",
+   "basis": "official page",
+   "source": "PARA",
+   "url": "https://parastory.com/pop-up-store-betrend-emporiem/"
+  },
+  "HOB-BR-0043": {
+   "group": "Ryohin Keikaku",
+   "th": "เรียวฮิน เคคาคุ",
+   "basis": "official page",
+   "source": "Ryohin Keikaku – Group companies",
+   "url": "https://www.ryohin-keikaku.jp/en/corporate/companies"
+  },
+  "HOB-BR-0044": {
+   "group": "MINISO Group",
+   "th": "มินิโซ่",
+   "basis": "other page",
+   "source": "ir.miniso.com",
+   "url": "https://ir.miniso.com/FAQs"
+  },
+  "HOB-BR-0050": {
+   "group": "Daiso Industries",
+   "th": "ไดโซ ซังเกียว",
+   "basis": "official page",
+   "source": "Daiso Industries",
+   "url": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2025/12/4b7aa750ddd7349682c1dfe59ca5b625.pdf#page=4"
+  },
+  "HOB-BR-0051": {
+   "group": "KK Group",
+   "th": "เคเค กรุ๊ป",
+   "basis": "other page",
+   "source": "kkv.cn",
+   "url": "https://www.kkv.cn/en-US/about"
+  },
+  "HOB-BR-0052": {
+   "group": "Blue Origin Group",
+   "th": "บลู ออริจิน กรุ๊ป",
+   "basis": "official page",
+   "source": "Blue Origin Group",
+   "url": "https://www.blueorigin.cn/retail"
+  },
+  "HOB-BR-0053": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "news",
+   "source": "ThaiSMEsCenter",
+   "url": "https://www.thaismescenter.com/%E0%B8%AA%E0%B9%88%E0%B8%AD%E0%B8%87-9-%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B8%B4%E0%B8%99%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%9A%E0%B9%87%E0%B8%94%E0%B9%80%E0%B8%95%E0%B8%A5%E0%B9%87%E0%B8%94-%E0%B8%88%E0%B8%B4%E0%B8%9B%E0%B8%B2%E0%B8%96%E0%B8%B0-%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%97%E0%B8%B3%E0%B8%81%E0%B8%B3%E0%B9%84%E0%B8%A3%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%87%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%B1%E0%B8%99/"
+  },
+  "HOB-BR-0055": {
+   "group": "Sanrio",
+   "th": "ซานริโอ",
+   "basis": "official page",
+   "source": "Sanrio SEA",
+   "url": "https://sanrio-sea.com/find-us/"
+  },
+  "HOB-BR-0065": {
+   "group": "MR. D.I.Y. Holding (Thailand)",
+   "th": "มิสเตอร์ ดี.ไอ.วาย. โฮลดิ้ง (ประเทศไทย)",
+   "basis": "official page",
+   "source": "MR D.I.Y. Group",
+   "url": "https://corporate.mrdiy.com/misc/agm/2026/Circular_to_Shareholders_2025.pdf#page=10"
+  },
+  "HOB-BR-0072": {
+   "group": "Toys“R”Us Asia",
+   "th": "ทอยส์อาร์อัส เอเชีย",
+   "basis": "official page",
+   "source": "Toys“R”Us Thailand",
+   "url": "https://www.toysrus.co.th/th-th/privacy-policy.html"
+  },
+  "HOB-BR-0073": {
+   "group": "POP MART Group",
+   "th": "ป๊อปมาร์ท กรุ๊ป",
+   "basis": "annual report",
+   "source": "POP MART 2026 Interim Report",
+   "url": "https://prod-out-res.popmart.com/cms/2026_INTERIM_REPORT_3ca5b69bf8.pdf#page=124"
+  },
+  "HOB-BR-0075": {
+   "group": "MINISO Group",
+   "th": "มินิโซ่",
+   "basis": "other page",
+   "source": "ir.miniso.com",
+   "url": "https://ir.miniso.com/2026-10-09-MINISO-Groups-Latest-Business-Update"
+  }
+ }
+}
