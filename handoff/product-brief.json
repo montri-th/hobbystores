@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-hobby-stores",
-  "productVersion": "0.3.11",
+  "productVersion": "0.3.12",
   "updatedOn": "2027-01-01",
   "language": "th-TH",
   "languages": [
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/hobbystores",
   "liveUrl": "https://montri-th.github.io/hobbystores/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/hobbystores/",
-  "releaseTag": "20270101-r1",
+  "releaseTag": "20270101-r4",
   "delivery": {
-    "cacheTag": "?v=20270101-r1"
+    "cacheTag": "?v=20270101-r4"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.14.0"
+    "version": "0.15.0"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -41,8 +41,8 @@
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
       "all": 3329,
-      "listed": 2841,
-      "review": 488,
+      "listed": 2840,
+      "review": 489,
       "default": "all"
     },
     "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
@@ -50,10 +50,10 @@
   "everyListing": {
     "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
     "records": 3329,
-    "passTheCountRule": 2841,
-    "withoutAProvince": 16,
-    "outOfTotals": 27,
-    "positionNotVerified": 11
+    "passTheCountRule": 2840,
+    "withoutAProvince": 7,
+    "outOfTotals": 33,
+    "positionNotVerified": 12
   },
   "areaMeasure": "neighbourhoods and provinces count brands; districts and subdistricts count listings; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "areaLevels": {
@@ -66,10 +66,10 @@
       "read": "one province at a time, when it is opened"
     },
     "listings": {
-      "withProvince": 3313,
-      "withDistrict": 2520,
-      "withSubdistrict": 2520,
-      "withoutAUsablePoint": 793,
+      "withProvince": 3322,
+      "withDistrict": 2894,
+      "withSubdistrict": 2894,
+      "withoutAUsablePoint": 427,
       "pointInAnotherDistrict": 0,
       "pointOutsideTheOutlines": 0
     }
@@ -97,8 +97,8 @@
         "Chon Buri",
         "Nonthaburi"
       ],
-      "listings": 1162,
-      "totalListings": 3302
+      "listings": 1166,
+      "totalListings": 3296
     },
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection; under 25 % the three provinces with most listings",
     "fixtures": {
@@ -112,10 +112,10 @@
         "วงแหวนรามอินทรา",
         "รังสิต–ฟิวเจอร์พาร์ค"
       ],
-      "brands": 47,
+      "brands": 50,
       "totalBrands": 225,
-      "listings": 94,
-      "totalListings": 3302
+      "listings": 114,
+      "totalListings": 3296
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
   },
@@ -162,8 +162,8 @@
     "master": {
       "title": "CityMETER Hobby Stores Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "fa77919fb78a2e1d0fa87d59edac3646743e3499584d8eb5c389e4f3984ddd67",
-      "exportedOn": "2026-12-26",
+      "exportSha256": "db3e51411ab8eb49188cea2a10a84297ef6267822b5d838ceaa21d50464e7607",
+      "exportedOn": "2027-01-01",
       "rows": 3329
     },
     "countRule": {
@@ -171,10 +171,10 @@
       "en": "One count per hobby store a brand's own source still lists — books, stationery, toys, collectibles, gifts and variety stores — with a province; a store under several brands is counted once."
     },
     "files": {
-      "data/shops.json": "c150b34bcf5d3d3eaf138265915916038df837b3bbe69fdbb33f7e3c417e480c",
-      "data/neighborhoods.geojson": "9be7639745825253bfe5fe3645f012eaa87d02abe2f348455b2581e06d37ae80",
-      "data/provinces.geojson": "366d599b4b6233b787fcd19c6dbbfedeaec112da044eb88d85feba93cc4d1ceb",
-      "data/venue-buildings.geojson": "c8c1a165dac2b66fbb087252b9f7b15182cb5416903fc20ce3ba65e4c5a24ad7",
+      "data/shops.json": "a50865c356be273bb77e6651138634bbc4885b46749270c5008a588dc64f38df",
+      "data/neighborhoods.geojson": "5c776dc5abad03aebb54cce3dba6e189f98a469730a238193bf85b9a3c9c9530",
+      "data/provinces.geojson": "c53957d13d552570f7331b2c7cc0943a9dbba20f9555aa31e0ff2239dcbdc6b9",
+      "data/venue-buildings.geojson": "01879d8f04ee3a2599b961ea467b54c18f308eceff30e84a39708f61d4334ae5",
       "data/brand-logos.json": "5e5dd26ea082b0764869c20415c29c8351e45cae35bd0369719d7e33977ed9dc",
       "data/venue-logos.json": "90a25548178632e0cfac0776df9a603cdd48b69e21cc5b278cd9a79802647e2a",
       "assets/brand-logos.svg": "0eb5292a7d254abb13e61ed247ff839933a1c661caa558c9cc49674806a347b9",
@@ -183,34 +183,35 @@
     },
     "counts": {
       "records": 3329,
-      "listed": 2841,
-      "waiting": 488,
-      "withProvince": 3313,
-      "outOfTotals": 27,
-      "placed": 2531,
+      "listed": 2840,
+      "waiting": 489,
+      "withProvince": 3322,
+      "outOfTotals": 33,
+      "placed": 2907,
       "placedBy": {
-        "host": 336,
-        "unverified": 11,
-        "own": 2165,
+        "host": 707,
+        "unverified": 12,
+        "own": 2169,
         "venue": 19
       },
       "brands": 225,
       "listedBrands": 221,
       "provinces": 77,
       "venues": 385,
-      "neighbourhoods": 214,
-      "inNeighbourhoods": 707,
+      "neighbourhoods": 273,
+      "inNeighbourhoods": 1029,
       "segments": {
         "stationery": 353,
         "gift": 1934,
-        "books": 825,
+        "books": 819,
         "toys": 190
       },
       "review": {
         "planned": 1,
-        "held": 459,
+        "held": 453,
         "not_counted": 1,
-        "duplicate": 27
+        "duplicate": 33,
+        "scope": 1
       }
     },
     "sourceLinksWithheld": {
@@ -222,7 +223,7 @@
       "2026-11-03",
       "2026-12-20"
     ],
-    "exportedOn": "2026-12-26"
+    "exportedOn": "2027-01-01"
   },
   "areaContext": {
     "measure": "population",

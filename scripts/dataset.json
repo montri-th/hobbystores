@@ -104,14 +104,17 @@
  "point": {
   "own": [
    "source_coordinate_not_field_verified",
-   "source_point_selected"
+   "source_point_selected",
+   "published_point_cited"
   ],
   "host": [
-   "host_reference"
+   "host_reference",
+   "host_venue_linked"
   ],
   "unverifiedRole": [
    "not_selected",
-   "no_selected_outlet_point_raw_source_unvalidated"
+   "no_selected_outlet_point_raw_source_unvalidated",
+   "no_selected_outlet_point"
   ],
   "rejectedRole": [
    "not_selected_conflicting_source_point"
